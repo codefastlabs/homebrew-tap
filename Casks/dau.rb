@@ -25,13 +25,13 @@ cask "dau" do
   app "Dau.app"
 
   caveats <<~EOS
-    This build is signed with a free Apple Developer account and is not notarized by Apple, so macOS Gatekeeper blocks it the first time you open it. To allow it once:
+    Dấu is signed with a free Apple Developer account and is not notarized by Apple, so macOS Gatekeeper blocks it the first time you open it. To allow it once:
 
       1. Open Dấu from Applications. macOS shows “Dấu” Not Opened: click Done.
-      2. Open System Settings › Privacy & Security. Under Security, next to “Dấu” was blocked to protect your Mac., click Open Anyway.
-      3. In Open “Dấu”?, click Open Anyway, then confirm with Touch ID or your password.
+      2. Open System Settings › Privacy & Security. Under Security, next to the line “Dấu” was blocked to protect your Mac, click Open Anyway.
+      3. In Open “Dấu”?, click Open Anyway, then confirm with Touch ID or an administrator’s name and password.
 
-    Dấu updates itself from inside the app.
+    When a new build is out, Dấu tells you and asks before installing it.
 
     `brew uninstall` removes only Dau.app. To remove the input method too, choose Uninstall… in Dấu first.
   EOS
