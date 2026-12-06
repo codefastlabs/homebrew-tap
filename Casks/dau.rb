@@ -1,8 +1,8 @@
 cask "dau" do
-  version "0.1.0-beta.2"
-  sha256 "363e3cd19dd3d5ba2ef2fb3c0826a1cfa3587700cbc3b742f884d4b5005f9895"
+  version "0.1.0-beta.3"
+  sha256 "813a269dd5d20b47ca3264783fda337de8f075d06e073061a136495754427d3d"
 
-  url "https://github.com/codefastlabs/dau/releases/download/v#{version}/Dau-#{version}.dmg"
+  url "https://github.com/codefastlabs/dau/releases/download/v#{version}/dau-#{version}.dmg"
   name "Dấu"
   desc "Vietnamese input method"
   homepage "https://dau.codefastlabs.com/"
