@@ -1,6 +1,6 @@
 cask "dau" do
-  version "0.1.0-beta.3"
-  sha256 "813a269dd5d20b47ca3264783fda337de8f075d06e073061a136495754427d3d"
+  version "0.1.0-beta.4"
+  sha256 "859e546cbe658ddceaf9e4167004518568b0a564c8ac02ae57e5e9b96c19ca56"
 
   url "https://github.com/codefastlabs/dau/releases/download/v#{version}/dau-#{version}.dmg"
   name "Dấu"
@@ -25,14 +25,6 @@ cask "dau" do
   app "Dau.app"
 
   caveats <<~EOS
-    Dấu is not notarized by Apple, so macOS blocks it the first time you open it. Allow it once:
-
-      1. Open Dấu from Applications. macOS shows “Dấu” Not Opened: click Done.
-      2. Open System Settings › Privacy & Security. Under Security, next to the line “Dấu” was blocked to protect your Mac, click Open Anyway.
-      3. In Open “Dấu”?, click Open Anyway, then confirm with Touch ID or an administrator’s name and password.
-
-    The same steps with pictures: https://dau.codefastlabs.com/#first-open
-
     `brew uninstall` removes only Dau.app. To remove the input method too, choose Uninstall… in Dấu first.
   EOS
 end
