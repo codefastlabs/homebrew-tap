@@ -1,6 +1,6 @@
 cask "dau" do
-  version "0.1.0-beta.4"
-  sha256 "859e546cbe658ddceaf9e4167004518568b0a564c8ac02ae57e5e9b96c19ca56"
+  version "0.1.0-beta.5"
+  sha256 "ba71ce136129454aaf62be179ff0eaa5ccd299c4d2a9dba106608016eabda5a5"
 
   url "https://github.com/codefastlabs/dau/releases/download/v#{version}/dau-#{version}.dmg"
   name "Dấu"
